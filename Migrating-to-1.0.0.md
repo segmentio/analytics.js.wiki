@@ -1,4 +1,3 @@
-
 Version `1.0.0` of analytics.js introduces a new model for tracking pageviews that was lacking from earlier versions. We used to assume that `initialize` meant a pageview had occurred, which works for some integrations, but not for others, and generally led to a bunch of edge cases being very hard to account for.
 
 In `1.0.0` we've added a new method called `page` that separates the idea of initialization from the actual tracking of pageloads. This means that it will be significantly easier for single page apps to track their pageviews with analytics.js. And folks who wanted to track additional properties on pageviews will benefit too.
@@ -35,6 +34,8 @@ analytics.page('Signup', { path: '/signup' });
 ```
 
 And then as usual we will take that `name` and those `properties` and convert them for each integration into the best way the integration knows how to track them. For example, in Mixpanel that will automatically track a `Viewed Signup Page` event so that you can use those page events in your funnels.
+
+That means you can also separate that `page` call out into your single-page apps individual page codebases without having to keep all of that logic in your top-level header template.
 
 
 ### New and Changed Options.
