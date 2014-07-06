@@ -1,0 +1,3 @@
+By default, Analytics.js will include adapters for (at the time this document was written) over 70 different analytics services. As this contributes a significant portion of the overall file size of Analytics.js, you may wish to customise your build to include only those adapters you need.
+
+A way to work around this problem is documented at https://github.com/segmentio/analytics.js/issues/278#issuecomment-28918768
