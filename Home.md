@@ -1,1 +1,1 @@
-Welcome to the analytics.js wiki!
+Docs are [here](https://segment.io/docs/libraries/analytics.js/)
