@@ -1,1 +1,0 @@
-Docs are [here](https://segment.io/docs/libraries/analytics.js/)
