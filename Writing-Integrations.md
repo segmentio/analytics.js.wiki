@@ -39,6 +39,10 @@ The most important thing to writing clean, easy-to-manage integrations is to **k
 
 If you run into any questions, check out a few of our existing integrations to see how we've done it.
 
+## Manual Testing
+
+When the local tests pass, you can try building and testing with a local version of [analytics.js](https://github.com/segmentio/analytics.js). During testing you can load your integration’s settings locally by calling [analytics.initialize():](https://cloudup.com/ciWF6do9bBo). When your integration goes live, Segment will take care of analytics.initialize in our custom-rendered version of analytics.js for each customer. 
+
 ## Contributing Checklist
 
 To help make contributing easy, here's all the things you need to remember:
@@ -50,5 +54,3 @@ To help make contributing easy, here's all the things you need to remember:
 - Add methods you want to support to the `prototype`. (`identify`, `track`, `pageview`, etc.)
 - Write tests for all of your integration's logic.
 - Run the tests and get everything passing.
-- Commit your changes with a nice commit message.
-- Submit your pull request.
