@@ -8,7 +8,7 @@ You can apply to be a Segment partner: https://segment.com/partners/.
 
 To start, we'll get you set up with our development environment. All of our development scripts and helpers are written in [node.js](http://nodejs.org), so you'll want to install that first by going to [nodejs.org](http://nodejs.org).
 
-Then after forking **analytics.js-integrations** just `cd` into the folder and run `make`:
+Then after forking **analytics.js-integration-<repo>** just `cd` into the folder and run `make`:
 
 ```bash
 $ cd analytics.js-integration-mixpanel
