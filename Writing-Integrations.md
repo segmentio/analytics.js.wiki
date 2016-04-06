@@ -37,6 +37,8 @@ When adding your own integration, the easiest way to figure out what major thing
 
 The most important thing to writing clean, easy-to-manage integrations is to **keep them small** and **clean up after each test**, so that the environment is never polluted by an individual test.
 
+Before releasing we’ll need to see a full suite of passing tests, including cross-browser testing in Sauce Labs. Your initial release should be 1.0.0.
+
 If you run into any questions, check out a few of our existing integrations to see how we've done it.
 
 ## Manual Testing
@@ -53,4 +55,5 @@ To help make contributing easy, here's all the things you need to remember:
 - Add an `initialize` method to your integration's `prototype`.
 - Add methods you want to support to the `prototype`. (`identify`, `track`, `pageview`, etc.)
 - Write tests for all of your integration's logic.
-- Run the tests and get everything passing.
+- Run the cross-browser tests and get everything passing.
+- Verify end to end with analytics.js.
