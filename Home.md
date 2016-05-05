@@ -2,7 +2,7 @@ If you're looking to install Analytics.js through Segment, visit the [Analytics.
 
 If you'd like to use Analytics.js outside of Segment but don't need to customize your build, pre-built [unminified][] or [minified][] versions of analytics.js found in the [root of this repository][analytics.js].
 
-Once you've done that, you'll want to mimic the Segment snippet by stubbing out the methods on the `window` and downloading your built version of the script asynchronously. For an example of doing that and initializing your integrations with options, [see here](https://gist.github.com/cyberwombat/11008970). (Thanks @cyberwombat!)
+Once you've done that, you'll want to mimic the Segment snippet by stubbing out the methods on the `window` and downloading your built version of the script asynchronously. For an example of doing that and initializing your integrations with options, [see here](https://gist.github.com/cyberwombat/11008970).
 
 If you're looking to produce a custom build of Analytics.js, see [Building a Custom Distribution](Building-a-Custom-Distribution).
 
