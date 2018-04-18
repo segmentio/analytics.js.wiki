@@ -1,4 +1,4 @@
-We're huge fans of open-source, and we absolutely love getting good contributions to analytics-js! Integrations are available to thousands of Segment customers and we have hundreds of integrations in already in our queue, so it's important that you do the following before writing a new integration.
+We're huge fans of open-source, and we absolutely love getting good contributions to analytics.js! Integrations are available to thousands of Segment customers and we have hundreds of integrations in already in our queue, so it's important that you do the following before writing a new integration.
 
 By working on an integration contribution to Segment you agree to the [Segment Platform Partners Agreement](https://segment.com/docs/legal/partnersagreement/).
 
