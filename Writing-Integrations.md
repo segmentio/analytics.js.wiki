@@ -1,8 +1,6 @@
-We're huge fans of open-source, and we absolutely love getting good contributions to analytics.js! Integrations are available to thousands of Segment customers and we have hundreds of integrations in already in our queue, so it's important that you do the following before writing a new integration.
+We're huge fans of open-source, and we absolutely love getting contributions to the analytics.js ecosystem! 
 
-By working on an integration contribution to Segment you agree to the [Segment Platform Partners Agreement](https://segment.com/docs/legal/partnersagreement/).
-
-You can apply to be a Segment partner: https://segment.com/partners/.
+Anyone can write an analytics.js integration plugin, and martech partners can apply to expose their plugins to Segment customers via our catalog: https://segment.com/partners/.
 
 ## Getting Set Up
 
@@ -43,11 +41,11 @@ Custom.prototype.track = function (event, properties) {
 };
 ```
 
-For the full API of static methods you can call on the base class, check out the [repo](https://github.com/segmentio/analytics.js-integration#api)
+For the full API you'll use to implement your plugin, check out the readme in the [repo](https://github.com/segmentio/analytics.js-integration#api)
 
 ### Facade
 
-The base class library relies on [`segmentio/facade`](https://github.com/segmentio/facade) which is a helper that makes working with the input to Analytics.js easier, by handling lots of common cases in one place. Check out that repo to understand the methods made available to you on each corresponding method type.
+The base class library relies on [`segmentio/facade`](https://github.com/segmentio/facade) which is a helper that makes working with the input to Analytics.js easier, by handling lots of common cases in one place. Check out that repo to understand the methods made available to you on each corresponding message type that gets passed into your methods.
 
 ## Writing Tests
 
