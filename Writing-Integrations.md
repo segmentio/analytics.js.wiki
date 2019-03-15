@@ -25,6 +25,30 @@ $ make test          # runs all of the tests in your terminal
 $ make test-browser  # runs all of the tests in your browser, for nicer debugging
 ```
 
+## Writing the Plugin logic
+
+The plugin is simple. You'll want to import our [`integration` base class](https://github.com/segmentio/analytics.js-integration). 
+
+Example
+```
+var integration = require('@segment/analytics.js-integration');
+
+var Custom = integration('Custom Analytics')
+  .global('_custom')
+  .assumesPageview()
+  .readyOnInitialize();
+
+Custom.prototype.track = function (event, properties) {
+  window._custom.push(['track', event, properties]);
+};
+```
+
+For the full API of static methods you can call on the base class, check out the [repo](https://github.com/segmentio/analytics.js-integration#api)
+
+### Facade
+
+The base class library relies on [`segmentio/facade`](https://github.com/segmentio/facade) which is a helper that makes working with the input to Analytics.js easier, by handling lots of common cases in one place. Check out that repo to understand the methods made available to you on each corresponding method type.
+
 ## Writing Tests
 
 Every contribution should be accompanied by matching tests. If you look inside of the `test/` directory, you'll see we're pretty serious about this. That's because:
