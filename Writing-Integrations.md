@@ -7,6 +7,7 @@ Anyone can write an analytics.js integration plugin, and martech partners can ap
 To start, we'll get you set up with our development environment. All of our development scripts and helpers are written in [node.js](http://nodejs.org), so you'll want to install that first by going to [nodejs.org](http://nodejs.org).
 
 Then you can fork an existing integration to get started. Here are some examples:
+* https://github.com/segmentio/analytics.js-integration-snap-pixel
 * https://github.com/segment-integrations/analytics.js-integration-mixpanel
 * https://github.com/segment-integrations/analytics.js-integration-fullstory
 * https://github.com/segment-integrations/analytics.js-integration-google-analytics
