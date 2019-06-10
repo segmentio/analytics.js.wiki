@@ -9,7 +9,7 @@ To start, we'll get you set up with our development environment. All of our deve
 Then you can fork an existing integration to get started. Here are some examples:
 * https://github.com/segmentio/analytics.js-integration-snap-pixel
 * https://github.com/segment-integrations/analytics.js-integration-mixpanel
-* https://github.com/segment-integrations/analytics.js-integration-fullstory
+* https://github.com/segmentio/analytics.js-integrations/tree/master/integrations/fullstory
 * https://github.com/segment-integrations/analytics.js-integration-google-analytics
 
 After forking **analytics.js-integration-{repo}** just `cd` into the folder and run `make`:
