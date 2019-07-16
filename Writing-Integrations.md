@@ -69,9 +69,14 @@ Before releasing we’ll need to see a full suite of passing tests, including cr
 
 If you run into any questions, check out a few of our existing integrations to see how we've done it.
 
-## Manual Testing
+## Further Testing
 
-When the local tests pass, you can try building and testing with a local version of [analytics.js](https://github.com/segmentio/analytics.js). During testing you can load your integration’s settings locally by calling [analytics.initialize():](https://cloudup.com/ciWF6do9bBo). When your integration goes live, Segment will take care of analytics.initialize in our custom-rendered version of analytics.js for each customer. 
+Before submitting for approval, we encourage you to enable your newly built integration in your own Segment workspace so that you can see it load on a test website in order examine the data flow downstream to your own tool's interface. In order to do this:
+
+1. Make sure all NPM package information is saved in your Developer Center Web Plugins component
+2. Add your integration to a Segment Source within your workspace by navigating to: https://app.segment.com/goto-my-workspace/destinations/catalog/YOURAPPNAME.
+3. Enable the integration with the relevant Settings configuration filled out and toggle on.
+4. Reach out to partner-support@segment.com with the Segment Source URL where you have the integration enabled as well as the public URL where Segment is implemented with subject line: "Enable Web Plugin: YOURAPPNAME"
 
 ## Contributing Checklist
 
