@@ -74,9 +74,8 @@ If you run into any questions, check out a few of our existing integrations to s
 Before submitting for approval, we encourage you to enable your newly built integration in your own Segment workspace so that you can see it load on a test website in order examine the data flow downstream to your own tool's interface. In order to do this:
 
 1. Make sure all NPM package information is saved in your Developer Center Web Plugins component
-2. Add your integration to a Segment Source within your workspace by navigating to: https://app.segment.com/goto-my-workspace/destinations/catalog/YOURAPPNAME.
+2. Add your integration to a Segment Source within your workspace by navigating to: https://app.segment.com/goto-my-workspace/destinations/catalog/<YOURAPPSLUG> - replacing <YOURAPPSLUG> with the slug you can find under App Info > Basic Info.
 3. Enable the integration with the relevant Settings configuration filled out and toggle on.
-4. Reach out to partner-support@segment.com with the Segment Source URL where you have the integration enabled as well as the public URL where Segment is implemented with subject line: "Enable Web Plugin: YOURAPPNAME"
 
 ## Contributing Checklist
 
